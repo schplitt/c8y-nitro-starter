@@ -22,11 +22,12 @@
     "roles": "c8y-nitro roles"
   },
   "dependencies": {
+    "@c8y/client": "^1025.15.4",
     "c8y-nitro": "^0.12.0",
     "nitro": "3.0.261103-rc"
   },
   "devDependencies": {
-    "rolldown": "^1.2.7",
+    "rolldown": "^1.3.4",
     "typescript": "^6.0.3"
   }
 }
