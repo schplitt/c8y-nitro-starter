@@ -1,0 +1,4 @@
+minimumReleaseAgeExclude:
+  - c8y-nitro@0.12.1
+  - c8y-realtime@0.4.1
+  - fake-c8y@0.5.2
